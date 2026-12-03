@@ -248,7 +248,7 @@ fcldir	product_dir	job
 ####################################
 product		version		qual	flags		<table_format=2>
 larcore		v11_00_00	-
-lardataalg	v11_00_00	-
+lardataalg	v11_00_01	-
 larvecutils	v11_00_00	-
 range		v3_0_12_0	-
 cetmodules	v3_27_04	-	only_for_build
